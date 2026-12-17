@@ -160,8 +160,8 @@ Adarsh Higher Secondary School, Nagda (MP Board)
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shivani-1508444&show_icons=true&hide_border=false&border_color=CCFBF1&title_color=0D9488&icon_color=2563EB&text_color=334155&bg_color=F8FAFC" width="48%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivani-1508444&layout=compact&hide_border=false&border_color=CCFBF1&title_color=0D9488&text_color=334155&bg_color=F8FAFC" width="48%" alt="Top languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=shivani-1508444&show_icons=true&hide_border=false&border_color=CCFBF1&title_color=0D9488&icon_color=2563EB&text_color=334155&bg_color=F8FAFC" width="48%" alt="GitHub stats"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivani-1508444&layout=compact&hide_border=false&border_color=CCFBF1&title_color=0D9488&text_color=334155&bg_color=F8FAFC" width="48%" alt="Top languages"/>
 
 </div>
 
